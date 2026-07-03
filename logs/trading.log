@@ -1,0 +1,49 @@
+2026-07-03 10:58:19,449 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 12:55:16,460 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 12:55:16,460 | INFO | Sending MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-03 12:55:16,654 | INFO | Order Success: {'orderId': 18720078196, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe7a211c8f9bc526441d09b', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783083319408}
+2026-07-03 13:29:18,445 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 13:30:26,973 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 13:30:26,974 | INFO | Sending MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-03 13:30:27,255 | INFO | Order Success: {'orderId': 18725838977, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ209af8f9267e6aefe1308', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783085430023}
+2026-07-03 13:31:08,158 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 13:31:08,159 | INFO | Sending LIMIT order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001, Price=1000.0
+2026-07-03 13:31:08,583 | ERROR | Binance API Error: APIError(code=-4164): Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-07-03 14:05:46,430 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:05:47,793 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:06:18,610 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:06:18,796 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:06:19,397 | INFO | Sending MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-03 14:06:19,823 | INFO | Order Success: {'orderId': 18731834490, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf14d4d3a836b0e8afadb', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783087582713}
+2026-07-03 14:06:34,864 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:06:35,084 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:06:35,715 | INFO | Sending LIMIT order | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=100000.0
+2026-07-03 14:06:35,897 | INFO | Order Success: {'orderId': 18731904884, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ13e7d110233b911e1148f3', 'price': '100000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783087598785}
+2026-07-03 14:07:53,647 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:07:53,831 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:08:21,628 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:08:21,799 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:08:30,942 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:08:31,124 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:15,529 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:15,693 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:17,066 | ERROR | Quantity must be greater than zero.
+2026-07-03 14:11:23,761 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:23,936 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:24,254 | ERROR | Side must be BUY or SELL.
+2026-07-03 14:11:33,930 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:34,094 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:11:34,426 | ERROR | HELLO is not a valid Futures symbol.
+2026-07-03 14:12:07,634 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:12:07,832 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:12:24,503 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:12:24,670 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:12:30,307 | INFO | Sending MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-07-03 14:12:35,821 | INFO | Order Success: {'orderId': 18732993669, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7b89421b07b232b955713a', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783087958708}
+2026-07-03 14:13:42,696 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:13:42,866 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:13:43,209 | INFO | Sending LIMIT order | Symbol=BTCUSDT, Side=SELL, Quantity=0.001, Price=200000.0
+2026-07-03 14:13:43,385 | INFO | Order Success: {'orderId': 18733177318, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3edf2e313caf84a0cad5e3', 'price': '200000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783088026288}
+2026-07-03 14:13:56,170 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:13:56,337 | INFO | Successfully connected to Binance Futures Testnet.
+2026-07-03 14:13:56,946 | ERROR | HELLO is not a valid Futures symbol.
